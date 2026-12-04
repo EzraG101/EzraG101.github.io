@@ -2,7 +2,7 @@
 
 const resourceNum = {
   name: "Resource Name",
-  link: "/assets/subject-number.pdf",
+  link: "/assets/language/subject-number.pdf",
   description: "Explains blah blah blah",
 };
 
@@ -13,6 +13,12 @@ const resourceNum = {
 // You can crtl + f to find them ^
 
 // psst don't forget the comma after every attribute ;)
+
+const resource23 = {
+  name: "Mean Curvature Flow (Lecture Notes)",
+  link: "/assets/english/geom-1.pdf",
+  description: "Lecture notes for my talk for USC's Differential Geometry II (MATH 535b). In this talk I gave a brief overview of the basics of mean curvature flow. I first introduced planar curves and their curve shortening flow. Then, I generalize the discussion to higher dimensions. Finally, I discussed some variants of mean curvature flow that help tackle singularities that arise in the flow.",
+};
 
 const resource22 = {
   name: "Introduction to Foliations (Lecture Notes)",
@@ -148,7 +154,7 @@ const resource1 = {
 
 // Add HERE
 
-const english_res = [resource22, resource21, resource18, resource17, resource16, resource15, resource20, resource19, resource5, resource4, resource3, resource2, resource1];
+const english_res = [resource23, resource22, resource21, resource18, resource17, resource16, resource15, resource20, resource19, resource5, resource4, resource3, resource2, resource1];
 const spanish_res = [
   resource6,
   resource7,
