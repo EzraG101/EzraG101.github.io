@@ -48,7 +48,7 @@ const paper1 = {
     "Simple Eigenvalues and Non-vanishing Eigenvectors of the Anderson Model",
   arxiv: "Analysis and Mathematical Physics",
   link: "https://link.springer.com/article/10.1007/s13324-026-01280-w?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=oa_20261113&utm_content=10.1007/s13324-026-01280-w",
-  description: "Watch me talk about these results at the USC Graduate Colloquium on my Youtube Channel <a href='https://youtu.be/2KGWdXYC0xM'>BeneathTheCurve</a>. </br> In this paper, we study spectral conditions on a randomly defined matrix on a graph, \\(G\\). Specifically, we construct a random matrix by adding a diagonal matrix,\\(V\\), with random i.i.d entries to the Laplacian matrix, \\(\\Delta\\), of the graph. We call a \\(V\\) good if \\(\\Delta+tV\\) has simple eigenvalues and non-vanishing eigenvectors for all but finitely many \\(t\\in\\mathbb R\\). Otherwise, we call \\(V\\) bad. We prove results on \\(\\mathbb P(V\\) is good\\()\\) for different probability distributions.",
+  description: "Watch me talk about these results at the USC Graduate Colloquium on my Youtube Channel: <a href='https://youtu.be/2KGWdXYC0xM'>BeneathTheCurve</a>. </br> In this paper, we study spectral conditions on a randomly defined matrix on a graph, \\(G\\). Specifically, we construct a random matrix by adding a diagonal matrix,\\(V\\), with random i.i.d entries to the Laplacian matrix, \\(\\Delta\\), of the graph. We call a \\(V\\) good if \\(\\Delta+tV\\) has simple eigenvalues and non-vanishing eigenvectors for all but finitely many \\(t\\in\\mathbb R\\). Otherwise, we call \\(V\\) bad. We prove results on \\(\\mathbb P(V\\) is good\\()\\) for different probability distributions.",
 };
 
 // Add HERE

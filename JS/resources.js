@@ -29,7 +29,7 @@ const resource22 = {
 const resource21 = {    
   name: "Simple Eigenvalues and Non-vanishing Eigenvectors of Random Matrices (Slides)",
   link: "/assets/english/mphy-2.pdf",
-  description: "Slides for my presentation at the Fall 2026 USC Graduate Colloquium. In this talk, which you can find in my YouTube Channel <a href='https://youtu.be/2KGWdXYC0xM'>BeneathTheCurve</a>, I discussed the Nodal Count Condition and presented original results concerning the probability of a random matrix satisfying this condition.",
+  description: "Slides for my presentation at the Fall 2026 USC Graduate Colloquium. In this talk, which you can find in my YouTube Channel, <a href='https://youtu.be/2KGWdXYC0xM'>BeneathTheCurve</a>, I discussed the Nodal Count Condition and presented original results concerning the probability of a random matrix satisfying this condition.",
 };
 
 const resource20 = {
